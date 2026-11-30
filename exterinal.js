@@ -1,6 +1,7 @@
 function bigText(){
 	document.getElementById('text').style.fontSize='20px';
 	document.getElementById('text2').style.fontSize='20px';
+	
 }
 function restMode(){
 	document.getElementById('text').style.fontSize='16px';
