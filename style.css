@@ -113,6 +113,46 @@ button{
 	height: 200px;
 
 }
+.questionheader{
+	text-align: center;
+}
+.teamchosen{
+	font-size: 12px;
+}
+.QNA{
+	max-width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #fffffff;
+	border-radius: 8px;
+	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.usersname{
+		width:300px;
+		padding: 10px;
+		margin: 5px;
+		border: 1px soild #prr;
+		border-radius: 5px;
+		box-sizing:border-box;
+		font-size:16px;
+	}
+	.message{
+		width:500px;
+		padding: 100px;
+		margin: 5px;
+		border: 1px soild #prr;
+		border-radius: 5px;
+		box-sizing:border-box;
+		font-size:16px;
+	}
+	.messagebox{
+		font-size:18px;
+	}
+	.error-msg{
+		color:red;
+	margin-top:5px;
+	font-size:14px;
+	}
 .missonTalk{
 	padding: 15px;
 }
@@ -212,6 +252,7 @@ li{
   overflow: hidden;
   background-color: #f1f1f1;
 }
+/* Sammys code */
 .navbar {
 	
 }
@@ -276,16 +317,7 @@ body, p {
 	float: right ;
 	width: 55% ;
 }
-/* copyright ending */ 
-a{
 
-	display:inline;
-	/* justify-content:space-evenly; */
-	width:350px;
-}
-#logo{
-	align-items:top-left;
-}
 
 .copyright2{
 	display: run-in ;

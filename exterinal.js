@@ -16,3 +16,46 @@ function nightMode(){
 	document.getElementById('text2').style.color='white';
 
 }
+function validateForm(){
+	 const name = document.getElementById("name").value.trim();
+	const nameErr = document.getElementById("name-error");
+
+	const teammember = document.getElementById("teammember").value;
+	const teammemberErr = document.getElementById("teammember-error");
+
+	const message = document.getElementById("message").value.trim();
+	const messageErr = document.getElementById("message-error");
+
+	let isValid = true;
+
+
+	nameErr.textContent = "";
+	teammemberErr.textContent = "";
+	messageErr.textContent = "";
+// Validate name
+	if (name === "") {
+		nameErr.textContent = "Please enter your name";
+		isValid = false;
+}
+
+// Validate team member
+	if (teammember === "") {
+		teammemberErr.textContent = "Please select a team member";
+		isValid = false;
+}
+
+// Validate message
+	if (message === "") {
+		messageErr.textContent = "Please enter your message";
+		isValid = false;
+}
+
+// Check validation result
+	if (isValid) {
+		alert("Form submitted, thank you!");
+		return true;
+		} 
+	else {
+    return false;
+  }
+}
