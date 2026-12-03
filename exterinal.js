@@ -52,7 +52,7 @@ function validateForm(){
 
 // Check validation result
 	if (isValid) {
-		alert("Form submitted, thank you!");
+		alert("Message sent , thank you!");
 		return true;
 		} 
 	else {
